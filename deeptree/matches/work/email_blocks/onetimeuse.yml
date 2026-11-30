@@ -7,5 +7,10 @@ matches:
     name: One Time Use Link Explanation
     label: One Time Use Link
     comment: "This is an expansion to explain how onetimesecret.com's one-time links work in an email."
-    replace: |-
-      Please note that this is a one-time use only link. You will not be able to view the content after navigating away from the page. Please note the information at the time of opening.
+    replace: >-
+      IMPORTANT: THIS LINK CAN ONLY BE OPENED ONCE
+
+
+      The link expires 7 days after it was created if you haven’t opened it.
+      Once you open it, you can view the information only during that visit.
+      Please save what you need before closing the page or navigating away.
