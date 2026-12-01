@@ -310,7 +310,10 @@ email manually.
   Direct: [greeting](global-variables.md#greeting). Indirect: none.
 - `;addongreet` inserts a randomized sentence that follows a greeting.
   Direct: [addongreeting](global-variables.md#addongreeting). Indirect: none.
-- `;otu` inserts a short explanation for a one-time-use link.
+- `;otu` inserts a plain-text warning for a one-time-use link. Place it directly
+  above the link so recipients see the warning before opening it. The notice
+  explains that the link expires after 7 days if unopened and that the
+  information is only available during the first visit.
   Direct and indirect globals: none; this is static text.
 - `;dtemail` inserts your configured Deeptree work email address.
   Direct: [workemail](global-variables.md#workemail). Indirect: none.
