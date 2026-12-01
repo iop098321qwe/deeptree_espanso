@@ -1,6 +1,6 @@
 {
   "name": "deeptree_espanso",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "espanso configuration files for Deeptree",
   "main": "index.js",
   "scripts": {

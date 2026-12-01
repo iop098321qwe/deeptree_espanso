@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.2.7](https://github.com/iop098321qwe/deeptree_espanso/compare/v0.2.6...v0.2.7) (2026-12-01)
+
+### Bug Fixes
+
+* **espanso:** highlight one-time link expiration ([6a0adc7](https://github.com/iop098321qwe/deeptree_espanso/commit/6a0adc7c2b57a091b33218f36d606c63f4b9c153))
+
 ## [0.2.6](https://github.com/iop098321qwe/deeptree_espanso/compare/v0.2.5...v0.2.6) (2026-11-23)
 
 ### Features
