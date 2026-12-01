@@ -1372,7 +1372,10 @@ email manually.</p>
   Direct: <a href="../global-variables/#greeting">greeting</a>. Indirect: none.</li>
 <li><code>;addongreet</code> inserts a randomized sentence that follows a greeting.
   Direct: <a href="../global-variables/#addongreeting">addongreeting</a>. Indirect: none.</li>
-<li><code>;otu</code> inserts a short explanation for a one-time-use link.
+<li><code>;otu</code> inserts a plain-text warning for a one-time-use link. Place it directly
+  above the link so recipients see the warning before opening it. The notice
+  explains that the link expires after 7 days if unopened and that the
+  information is only available during the first visit.
   Direct and indirect globals: none; this is static text.</li>
 <li><code>;dtemail</code> inserts your configured Deeptree work email address.
   Direct: <a href="../global-variables/#workemail">workemail</a>. Indirect: none.</li>
